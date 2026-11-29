@@ -1,19 +1,19 @@
 {
-  "version": "0.1.25",
-  "notes": "- Capabilities and Friends redesigns, Add friend or team, friends' status, and backup agents",
-  "pub_date": "2026-11-28T15:28:10Z",
+  "version": "0.1.26",
+  "notes": "- Gruppchatt-knapp i projektet, räknare för inbjudningar, Teams hittar repot från projektets mapp, profilbild\n- Rätta test: formattexten nämner inte datoråtkomst för agenter utan den\n- Teamkörningar fastnar inte på beviljade mappar; kortare körkort med Show more; Memory utan sidscroll; klickbar Environment; snurra och blå prick i sidomenyn\n- Chatten öppnas längst ner vid det färskaste och stannar där medan kort och bilder lastas\n- Rätta sammanslagning av teams-ui-testet\n- Teamboxar går att flytta; Arrange lägger Team Bridge och personer ovanför Managern",
+  "pub_date": "2026-11-29T21:46:03Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "cO/llJycRra6p97cRB6vtWCpIk0OxC/6BcnvMrztlvd/BTFB4LII/6xepaGVVl4xQlEsayksWrruLsnMSLmIAQ==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.25/0rqestra_0.1.25_x64-setup.exe"
+      "signature": "wPCnYJnl/3wk1I5sn1nda1i7mKyViiDrdXj6y1EfBbiFUhlgaGsdO4nDm3pCI3HRbPSBPlnmzuW1ZCRyLAJ6AQ==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.26/0rqestra_0.1.26_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "bQJn6D+xRagsEVqVmpmZINiXjNR24DSTiU66ifAM1gMQfU1rAvRjwuH7jAx+BWj0QQPo+meVrgtuvIGnuNwbCg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.25/0rqestra_0.1.25_universal.zip"
+      "signature": "al/BYl+LmQN40KAnVMtshAMPCO2dgrudviZTUsL0r+j5drrOHtMF/wLlyzN1zxm9PoELz3vI0Osgn7MAfs0sCA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.26/0rqestra_0.1.26_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "bQJn6D+xRagsEVqVmpmZINiXjNR24DSTiU66ifAM1gMQfU1rAvRjwuH7jAx+BWj0QQPo+meVrgtuvIGnuNwbCg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.25/0rqestra_0.1.25_universal.zip"
+      "signature": "al/BYl+LmQN40KAnVMtshAMPCO2dgrudviZTUsL0r+j5drrOHtMF/wLlyzN1zxm9PoELz3vI0Osgn7MAfs0sCA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.26/0rqestra_0.1.26_universal.zip"
     }
   }
 }
