@@ -1,19 +1,19 @@
 {
-  "version": "0.1.29",
-  "notes": "- Work directly får committa och pusha som en utvecklare; Publish release-knapp i appen\n- Balansera prenumerationerna: Planner ser vad som är kvar, uppgifter startar på agent med utrymme, direktläget växlar till Codex när Claude är slut\n- Sidomenyn som Codex: Pinned, Projects och Recent, sök och nål på varje rad",
-  "pub_date": "2026-11-30T19:13:20Z",
+  "version": "0.1.30",
+  "notes": "- Use Chrome: Work directly kan använda din egen Chrome via Claude-tillägget (Canvas och andra sidor)\n- PDF:er blir text för alla agenter, med en egen PDF-läsare utan tredjepartskod\n- Smoke-testet känner till Canvas-API:t i preload, så CI och nedladdningsbygget går igenom igen\n- Arbetssteg fälls ihop som i Claude Code; lugnare snurra; Friends i Discord-stil\n- Rätta projektets ⋯-meny i sidomenyn: menyn spänner över hela raden igen i stället för att bli lika smal som ⋯-knappen, och sidomenyn rullar inte i sidled\n- Skydda sparade projekt: oläslig sparfil kopieras undan i stället för att skrivas över, och misslyckad sparning visas tydligt\n- Projektets ⋯-meny svävar fritt i fönstret i stället för att klämmas i sidomenyn; stegrader i direktläget på egna rader\n- Hämta från Canvas: koppla Canvas med en egen åtkomsttoken, välj kurs och filer, spara i projektets mapp\n- Panelgranskning: alla anslutna AI:er granskar samtidigt tills alla godkänner; fler uppgifter parallellt",
+  "pub_date": "2026-11-30T21:14:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "C11YQefFaO7gcgKVXugNrt1IAMgETYri7SDhFaonKUaAG9Pb6vxh7iPf0jkdf/ljODh5G9az+g0KtGsTGfzgDg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.29/0rqestra_0.1.29_x64-setup.exe"
+      "signature": "VmY0Tv8NWwXAHruZCrkGuroJORcsQxfGGtNicGN50xYZKgCV1L4K7bAscOrLwQIYBfgA/8UHkhl3XIoA310FCg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.30/0rqestra_0.1.30_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "G6TsvOAwoZ1EUnYNwMfCnygp22FQc8bGxITxpKLWS09gBI8C3IZJFZxScKeMXNOl9Wfg0MTGRijCDUTKG2IoAw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.29/0rqestra_0.1.29_universal.zip"
+      "signature": "i+meBAplZDvU99Nrr09XKZJVybwQqf9FdviZzQ19+aLKNmYcVrw6pd5isJTZZGc7W7SRHkULWOaRmj429foADw==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.30/0rqestra_0.1.30_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "G6TsvOAwoZ1EUnYNwMfCnygp22FQc8bGxITxpKLWS09gBI8C3IZJFZxScKeMXNOl9Wfg0MTGRijCDUTKG2IoAw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.29/0rqestra_0.1.29_universal.zip"
+      "signature": "i+meBAplZDvU99Nrr09XKZJVybwQqf9FdviZzQ19+aLKNmYcVrw6pd5isJTZZGc7W7SRHkULWOaRmj429foADw==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.30/0rqestra_0.1.30_universal.zip"
     }
   }
 }
