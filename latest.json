@@ -1,19 +1,19 @@
 {
-  "version": "0.1.30",
-  "notes": "- Use Chrome: Work directly kan använda din egen Chrome via Claude-tillägget (Canvas och andra sidor)\n- PDF:er blir text för alla agenter, med en egen PDF-läsare utan tredjepartskod\n- Smoke-testet känner till Canvas-API:t i preload, så CI och nedladdningsbygget går igenom igen\n- Arbetssteg fälls ihop som i Claude Code; lugnare snurra; Friends i Discord-stil\n- Rätta projektets ⋯-meny i sidomenyn: menyn spänner över hela raden igen i stället för att bli lika smal som ⋯-knappen, och sidomenyn rullar inte i sidled\n- Skydda sparade projekt: oläslig sparfil kopieras undan i stället för att skrivas över, och misslyckad sparning visas tydligt\n- Projektets ⋯-meny svävar fritt i fönstret i stället för att klämmas i sidomenyn; stegrader i direktläget på egna rader\n- Hämta från Canvas: koppla Canvas med en egen åtkomsttoken, välj kurs och filer, spara i projektets mapp\n- Panelgranskning: alla anslutna AI:er granskar samtidigt tills alla godkänner; fler uppgifter parallellt",
-  "pub_date": "2026-11-30T21:14:06Z",
+  "version": "0.1.31",
+  "notes": "- Publish release i appen räknas som godkännandet när en godkännare startar den\n- Use Chrome: agenten öppnar egna flikar och vet var Chalmers Canvas ligger\n- Samlade förbättringar: direktlägets etikett, Continue with the team, automatisk planstart, zoom som sparas\n- Work directly och Use Chrome fungerar även i projekt utan kopplad mapp (projektets egen mapp i 0rqestra)\n- Managern hänvisar till Work directly och Use Chrome när man ber den hämta från webben eller Canvas",
+  "pub_date": "2026-11-30T21:56:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "VmY0Tv8NWwXAHruZCrkGuroJORcsQxfGGtNicGN50xYZKgCV1L4K7bAscOrLwQIYBfgA/8UHkhl3XIoA310FCg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.30/0rqestra_0.1.30_x64-setup.exe"
+      "signature": "z9ifwn2SuDmCpkwBPWEhfuRwznaNx7lMrKmixPNqQ9BsUmeHjh+d28MPr/+EdHhRQn2xubITqFRbLxcwjos6BA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.31/0rqestra_0.1.31_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "i+meBAplZDvU99Nrr09XKZJVybwQqf9FdviZzQ19+aLKNmYcVrw6pd5isJTZZGc7W7SRHkULWOaRmj429foADw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.30/0rqestra_0.1.30_universal.zip"
+      "signature": "rOEv1JaIgOal7pOxqolM1iUeVFMGtPPK5+AoVN4w2fyOnStjGd+quuEFO0gm9juG6ydySIKYikJevLOWYdWFBg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.31/0rqestra_0.1.31_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "i+meBAplZDvU99Nrr09XKZJVybwQqf9FdviZzQ19+aLKNmYcVrw6pd5isJTZZGc7W7SRHkULWOaRmj429foADw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.30/0rqestra_0.1.30_universal.zip"
+      "signature": "rOEv1JaIgOal7pOxqolM1iUeVFMGtPPK5+AoVN4w2fyOnStjGd+quuEFO0gm9juG6ydySIKYikJevLOWYdWFBg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.31/0rqestra_0.1.31_universal.zip"
     }
   }
 }
