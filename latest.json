@@ -1,19 +1,19 @@
 {
-  "version": "0.1.27",
-  "notes": "- Claudes användning: läs både 5-timmars- och veckofönstret (unifiedWindows); ett fönster som nollställts visas som fullt igen\n- Memory-knappen borta ur sidhuvudet; Memory nås från projektets ⋯-meny\n- Environment-raden uppdateras när mappar och åtkomst ändras; chatten följer med längst ner när fönstret krymper; Access-dialogens rubrik\n- Friends i stället för Teams med vänlista i sidomenyn; Access-knapp på projektet med ägare, redigerare och läsare",
-  "pub_date": "2026-11-30T09:21:22Z",
+  "version": "0.1.28",
+  "notes": "- Run commands: Claude Code får också köra tester och byggen i projektets mapp\n- Rätta lintfel i direktläget\n- Work directly: Claude Code läser och ändrar projektets mapp själv när man skriver, som i en terminal\n- Planer kastas inte för konstiga filnamn (de lagas eller blir notes/<id>.md); Ctrl +/-/0 zoomar appen",
+  "pub_date": "2026-11-30T10:29:26Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "u2Qg+OalI6hLMHNAnR86dDRaEnG9xiT4uqhxyXMZOgMIa0UyZv+wblgXgCyfygczo1ypvkp0+UhjoEqNRZvmBg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.27/0rqestra_0.1.27_x64-setup.exe"
+      "signature": "y2NuAK6W9RRIjWlxRQm3N1WhRi43bfHEMaAaH7OOnypeKEP9ujRTd5dx5+gP7fbCcx7bxvdQtEK7rzEdHjgwAA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.28/0rqestra_0.1.28_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "8klsTG1H31+B8WWSb8sql7dJqThr/gRsiVn7qzYn7y38Bt6heM/gUSCMoAgSdS+gxXvWLkwIckSk/8LeNsmbBw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.27/0rqestra_0.1.27_universal.zip"
+      "signature": "aDES7CHcUO7lQVLBxit28JS7iUGPc1xuvLYrxZaoP4V0dY/Qkdxd3FnnLgefRYPT8/x1+WeCOV7gcW9yfWalBg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.28/0rqestra_0.1.28_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "8klsTG1H31+B8WWSb8sql7dJqThr/gRsiVn7qzYn7y38Bt6heM/gUSCMoAgSdS+gxXvWLkwIckSk/8LeNsmbBw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.27/0rqestra_0.1.27_universal.zip"
+      "signature": "aDES7CHcUO7lQVLBxit28JS7iUGPc1xuvLYrxZaoP4V0dY/Qkdxd3FnnLgefRYPT8/x1+WeCOV7gcW9yfWalBg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.28/0rqestra_0.1.28_universal.zip"
     }
   }
 }
