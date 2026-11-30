@@ -1,19 +1,19 @@
 {
-  "version": "0.1.26",
-  "notes": "- Gruppchatt-knapp i projektet, räknare för inbjudningar, Teams hittar repot från projektets mapp, profilbild\n- Rätta test: formattexten nämner inte datoråtkomst för agenter utan den\n- Teamkörningar fastnar inte på beviljade mappar; kortare körkort med Show more; Memory utan sidscroll; klickbar Environment; snurra och blå prick i sidomenyn\n- Chatten öppnas längst ner vid det färskaste och stannar där medan kort och bilder lastas\n- Rätta sammanslagning av teams-ui-testet\n- Teamboxar går att flytta; Arrange lägger Team Bridge och personer ovanför Managern",
-  "pub_date": "2026-11-29T21:46:03Z",
+  "version": "0.1.27",
+  "notes": "- Claudes användning: läs både 5-timmars- och veckofönstret (unifiedWindows); ett fönster som nollställts visas som fullt igen\n- Memory-knappen borta ur sidhuvudet; Memory nås från projektets ⋯-meny\n- Environment-raden uppdateras när mappar och åtkomst ändras; chatten följer med längst ner när fönstret krymper; Access-dialogens rubrik\n- Friends i stället för Teams med vänlista i sidomenyn; Access-knapp på projektet med ägare, redigerare och läsare",
+  "pub_date": "2026-11-30T09:21:22Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "wPCnYJnl/3wk1I5sn1nda1i7mKyViiDrdXj6y1EfBbiFUhlgaGsdO4nDm3pCI3HRbPSBPlnmzuW1ZCRyLAJ6AQ==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.26/0rqestra_0.1.26_x64-setup.exe"
+      "signature": "u2Qg+OalI6hLMHNAnR86dDRaEnG9xiT4uqhxyXMZOgMIa0UyZv+wblgXgCyfygczo1ypvkp0+UhjoEqNRZvmBg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.27/0rqestra_0.1.27_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "al/BYl+LmQN40KAnVMtshAMPCO2dgrudviZTUsL0r+j5drrOHtMF/wLlyzN1zxm9PoELz3vI0Osgn7MAfs0sCA==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.26/0rqestra_0.1.26_universal.zip"
+      "signature": "8klsTG1H31+B8WWSb8sql7dJqThr/gRsiVn7qzYn7y38Bt6heM/gUSCMoAgSdS+gxXvWLkwIckSk/8LeNsmbBw==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.27/0rqestra_0.1.27_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "al/BYl+LmQN40KAnVMtshAMPCO2dgrudviZTUsL0r+j5drrOHtMF/wLlyzN1zxm9PoELz3vI0Osgn7MAfs0sCA==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.26/0rqestra_0.1.26_universal.zip"
+      "signature": "8klsTG1H31+B8WWSb8sql7dJqThr/gRsiVn7qzYn7y38Bt6heM/gUSCMoAgSdS+gxXvWLkwIckSk/8LeNsmbBw==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.27/0rqestra_0.1.27_universal.zip"
     }
   }
 }
