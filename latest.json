@@ -1,19 +1,19 @@
 {
-  "version": "0.1.28",
-  "notes": "- Run commands: Claude Code får också köra tester och byggen i projektets mapp\n- Rätta lintfel i direktläget\n- Work directly: Claude Code läser och ändrar projektets mapp själv när man skriver, som i en terminal\n- Planer kastas inte för konstiga filnamn (de lagas eller blir notes/<id>.md); Ctrl +/-/0 zoomar appen",
-  "pub_date": "2026-11-30T10:29:26Z",
+  "version": "0.1.29",
+  "notes": "- Work directly får committa och pusha som en utvecklare; Publish release-knapp i appen\n- Balansera prenumerationerna: Planner ser vad som är kvar, uppgifter startar på agent med utrymme, direktläget växlar till Codex när Claude är slut\n- Sidomenyn som Codex: Pinned, Projects och Recent, sök och nål på varje rad",
+  "pub_date": "2026-11-30T19:13:20Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "y2NuAK6W9RRIjWlxRQm3N1WhRi43bfHEMaAaH7OOnypeKEP9ujRTd5dx5+gP7fbCcx7bxvdQtEK7rzEdHjgwAA==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.28/0rqestra_0.1.28_x64-setup.exe"
+      "signature": "C11YQefFaO7gcgKVXugNrt1IAMgETYri7SDhFaonKUaAG9Pb6vxh7iPf0jkdf/ljODh5G9az+g0KtGsTGfzgDg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.29/0rqestra_0.1.29_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "aDES7CHcUO7lQVLBxit28JS7iUGPc1xuvLYrxZaoP4V0dY/Qkdxd3FnnLgefRYPT8/x1+WeCOV7gcW9yfWalBg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.28/0rqestra_0.1.28_universal.zip"
+      "signature": "G6TsvOAwoZ1EUnYNwMfCnygp22FQc8bGxITxpKLWS09gBI8C3IZJFZxScKeMXNOl9Wfg0MTGRijCDUTKG2IoAw==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.29/0rqestra_0.1.29_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "aDES7CHcUO7lQVLBxit28JS7iUGPc1xuvLYrxZaoP4V0dY/Qkdxd3FnnLgefRYPT8/x1+WeCOV7gcW9yfWalBg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.28/0rqestra_0.1.28_universal.zip"
+      "signature": "G6TsvOAwoZ1EUnYNwMfCnygp22FQc8bGxITxpKLWS09gBI8C3IZJFZxScKeMXNOl9Wfg0MTGRijCDUTKG2IoAw==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.29/0rqestra_0.1.29_universal.zip"
     }
   }
 }
