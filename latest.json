@@ -1,19 +1,19 @@
 {
-  "version": "0.1.35",
-  "notes": "- Versionsbesked vid uppdateringskoll och delade projekt syns direkt",
-  "pub_date": "2026-12-01T17:57:15Z",
+  "version": "0.1.36",
+  "notes": "- Migrationen för projekt utan repo kan köras flera gånger\n- Kimi-inloggning märks direkt, och Teams borta helt\n- Dela projekt med vänner utan repo, Teams bort och mappval utan utforskaren\n- Delningsdialogen förklarar varför Send invitation är grå\n- Välj mappar i en rullgardin i appen i stället för utforskaren",
+  "pub_date": "2026-12-01T19:10:39Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "eyxvixHFnSEVDLzI7Vtjit3KEO/7XdN8WcMz22pCT/UnZ7kco+Log+5MPBfgU/GPSY8yMY4hTOsfkR+9y15nBg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.35/0rqestra_0.1.35_x64-setup.exe"
+      "signature": "YMIXArWo4kuPRUrCR6VNvfxPQ5O/Hd2JRXa/AL088gHOnCgZl0Xg4n1E6KnCBfwp3ZVMM9Np63Vq2d+ZEtrgDA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.36/0rqestra_0.1.36_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "lmi8yBtZ06/k7yX8qNH0ImkWEaoWFjatVTupmzcyUXrEVGkthswadGIHQhN90xANRdb3LhBX7/emgKsA0YCRAQ==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.35/0rqestra_0.1.35_universal.zip"
+      "signature": "wrr6YvYtM1lPrBmzPJ5Bk1HAC+6R48Zzxs7t1K8kgN+tWFpOrO7DCoEJP9nVHtxCUv9qwlxMtkfRxII5ihKkCA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.36/0rqestra_0.1.36_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "lmi8yBtZ06/k7yX8qNH0ImkWEaoWFjatVTupmzcyUXrEVGkthswadGIHQhN90xANRdb3LhBX7/emgKsA0YCRAQ==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.35/0rqestra_0.1.35_universal.zip"
+      "signature": "wrr6YvYtM1lPrBmzPJ5Bk1HAC+6R48Zzxs7t1K8kgN+tWFpOrO7DCoEJP9nVHtxCUv9qwlxMtkfRxII5ihKkCA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.36/0rqestra_0.1.36_universal.zip"
     }
   }
 }
