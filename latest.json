@@ -1,19 +1,19 @@
 {
-  "version": "0.1.32",
-  "notes": "- Work directly: Codex kan också committa och pusha, och valet av verktyg följer användningen\n- Alla källfiler får användas: upp till 60 referenser, resten delas ut i omgångar när agenten ber om dem\n- Planer kastas inte längre för för många referenser eller anteckningar i en handoff\n- Dokumentprodukter: rapporten syns som ett dokument i trädet, uppdateras live och sparas som Word\n- Inklistrade bilder: skarp miniatyr och förstoring i full storlek",
-  "pub_date": "2026-12-01T08:12:23Z",
+  "version": "0.1.33",
+  "notes": "- Publish release skickar alltid godkännandet till GitHub, oberoende av den lokala kopians workflow-fil\n- Planer rättas i stället för att kastas: beroenden läggs till, .docx blir Markdown, dubbla filer och okända produkter släpps",
+  "pub_date": "2026-12-01T12:29:05Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "0geE1CEY0kJktKeIrqCgnBenmYDtfi2kw/lY3TVjK/Qtje3tKaIncg2h5VRLRlNIkVW602cAd9IzAZ29NXIQDw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.32/0rqestra_0.1.32_x64-setup.exe"
+      "signature": "mYb2e6EeTuZKaox6Tsalh+RggGYh6VXQLC4nbW+q51XxF7s1llJiUOpTcR56DMn+ZbcjZuKTy9w7QxAavVLCBw==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.33/0rqestra_0.1.33_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "NGBirVokfCD7veIX3jqWb5uEUu3l/7KaDK/Vh5gvOXVES4DS+WmVtQXToUKkZK1ak8OGPH6GRhakZ2EdBZInDA==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.32/0rqestra_0.1.32_universal.zip"
+      "signature": "3GxNOHfKj6mnNrAiQvx8GOu7H3WSK7Quc1mpuJJnrVXPbrvvsyaQAcdynIHNUQiMwnMVmE+m8lwxLFzpZw/dAQ==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.33/0rqestra_0.1.33_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "NGBirVokfCD7veIX3jqWb5uEUu3l/7KaDK/Vh5gvOXVES4DS+WmVtQXToUKkZK1ak8OGPH6GRhakZ2EdBZInDA==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.32/0rqestra_0.1.32_universal.zip"
+      "signature": "3GxNOHfKj6mnNrAiQvx8GOu7H3WSK7Quc1mpuJJnrVXPbrvvsyaQAcdynIHNUQiMwnMVmE+m8lwxLFzpZw/dAQ==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.33/0rqestra_0.1.33_universal.zip"
     }
   }
 }
