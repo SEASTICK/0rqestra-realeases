@@ -1,19 +1,19 @@
 {
-  "version": "0.1.34",
-  "notes": "- Projektsida vid klick på projektnamnet och notis om delade projekt\n- Windows: städa testets temp-mapp med omförsök\n- Agents page: saved agents reused across projects\n- Pending work from earlier sessions: Add AI connections, team-run edits and discovery, manager skills tests, friends notes migration\n- GitHub Copilot och Kimi Code som egna verktyg med inloggning\n- Rätta lintfel i Office-läsaren\n- Teamkörningar läser alla filer i projektmappen och Office-filer; slutar fråga sig själva; Planner planerar inte kodkörning\n- Friends' status: Online, Idle, Away and Offline, with Set me away",
-  "pub_date": "2026-12-01T17:50:57Z",
+  "version": "0.1.35",
+  "notes": "- Versionsbesked vid uppdateringskoll och delade projekt syns direkt",
+  "pub_date": "2026-12-01T17:57:15Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "XJlQBzzJ8RZ0CLUoxsumZlFH4CWsIC8+WR1/kklYWDY7ksM0Fu/Yk6pMZK7o5BqgUhA5ReOP7h7sNwwIDXwUBw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.34/0rqestra_0.1.34_x64-setup.exe"
+      "signature": "eyxvixHFnSEVDLzI7Vtjit3KEO/7XdN8WcMz22pCT/UnZ7kco+Log+5MPBfgU/GPSY8yMY4hTOsfkR+9y15nBg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.35/0rqestra_0.1.35_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "lQidMLeLcvXPHFqzF24TRMbO63l72JPhnmjTMEy5cYngBJw7Y58FGuSvku8SHwbRO6WVWIslob9Vcft2/86wBg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.34/0rqestra_0.1.34_universal.zip"
+      "signature": "lmi8yBtZ06/k7yX8qNH0ImkWEaoWFjatVTupmzcyUXrEVGkthswadGIHQhN90xANRdb3LhBX7/emgKsA0YCRAQ==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.35/0rqestra_0.1.35_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "lQidMLeLcvXPHFqzF24TRMbO63l72JPhnmjTMEy5cYngBJw7Y58FGuSvku8SHwbRO6WVWIslob9Vcft2/86wBg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.34/0rqestra_0.1.34_universal.zip"
+      "signature": "lmi8yBtZ06/k7yX8qNH0ImkWEaoWFjatVTupmzcyUXrEVGkthswadGIHQhN90xANRdb3LhBX7/emgKsA0YCRAQ==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.35/0rqestra_0.1.35_universal.zip"
     }
   }
 }
