@@ -1,19 +1,19 @@
 {
-  "version": "0.1.36",
-  "notes": "- Migrationen för projekt utan repo kan köras flera gånger\n- Kimi-inloggning märks direkt, och Teams borta helt\n- Dela projekt med vänner utan repo, Teams bort och mappval utan utforskaren\n- Delningsdialogen förklarar varför Send invitation är grå\n- Välj mappar i en rullgardin i appen i stället för utforskaren",
-  "pub_date": "2026-12-01T19:10:39Z",
+  "version": "0.1.37",
+  "notes": "- Profilbilder delas med vänner, arbete med Managern syns i loggboken, vitare ljust läge\n- Loggbok per person i trädet, Update-knapp och repo-lösa projekt skickar loggbok\n- Team skapas automatiskt, Get started borta, och repo ger arbetsmapp\n- Enklare Friends: en vänlista, vänvy med inbjudan och delade projekt\n- Rök-testet känner igen folders-API:t",
+  "pub_date": "2026-12-01T20:04:38Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "YMIXArWo4kuPRUrCR6VNvfxPQ5O/Hd2JRXa/AL088gHOnCgZl0Xg4n1E6KnCBfwp3ZVMM9Np63Vq2d+ZEtrgDA==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.36/0rqestra_0.1.36_x64-setup.exe"
+      "signature": "yjxpoAn4orozxEZmz2FK0DuF/Y6CEF6PbpELMpUXzTM8jGopoGVO7Hdp1YMA9E9ftqfNiTJk+L6vCU8LTSHJAQ==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.37/0rqestra_0.1.37_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "wrr6YvYtM1lPrBmzPJ5Bk1HAC+6R48Zzxs7t1K8kgN+tWFpOrO7DCoEJP9nVHtxCUv9qwlxMtkfRxII5ihKkCA==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.36/0rqestra_0.1.36_universal.zip"
+      "signature": "h0RtyFKm68GhtJ5bXDfdZ5vO9ENpBJWRjs5ij3HUn9Wb3Glhk+Ogrqr57Ys6WRu4EIDPJ/kgip/TDH/HCqsgDw==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.37/0rqestra_0.1.37_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "wrr6YvYtM1lPrBmzPJ5Bk1HAC+6R48Zzxs7t1K8kgN+tWFpOrO7DCoEJP9nVHtxCUv9qwlxMtkfRxII5ihKkCA==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.36/0rqestra_0.1.36_universal.zip"
+      "signature": "h0RtyFKm68GhtJ5bXDfdZ5vO9ENpBJWRjs5ij3HUn9Wb3Glhk+Ogrqr57Ys6WRu4EIDPJ/kgip/TDH/HCqsgDw==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.37/0rqestra_0.1.37_universal.zip"
     }
   }
 }
