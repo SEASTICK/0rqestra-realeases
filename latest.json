@@ -1,19 +1,19 @@
 {
-  "version": "0.1.38",
-  "notes": "- Live Sync phases 1 and 2: Live Event Server, teammates' agents, activity and checklist sync\n- Project invitations open the same shared project, tree and repository",
-  "pub_date": "2026-12-02T20:55:17Z",
+  "version": "0.1.39",
+  "notes": "- Inloggning i appen utan PowerShell, Copilot och Kimi fungerar, blå ikon för delade projekt\n- Friends: ingen vän öppnas automatiskt; klick på en vän visar era delade projekt, klick igen stänger",
+  "pub_date": "2026-12-02T21:46:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "WLB/2Ik0ytR8MjxSi3MGAcIdJ7luWxNmTbIlFmt0AJASb8WC0nwFV6UPMGIYHqP0fUvYl8+Y51a7IJWBheu+Cg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.38/0rqestra_0.1.38_x64-setup.exe"
+      "signature": "arKzOkCHjjbfO0NVVDq9WohHkPg/GRszdYRAMzoSM2mxnHpGYSak6eNg7lcomiAY1GNEC6di4vNIu4f629RqBg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.39/0rqestra_0.1.39_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "J4ggLm8CNGak01g3B1RAL1uOZ8GvQuWhPUeReeD9k/GUDrr/46zsjzrcX2feJFXx22fDJnsENyR2kpG6Cys5DA==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.38/0rqestra_0.1.38_universal.zip"
+      "signature": "LoVLLVmnjFJqH0YDXHYpUiDsvJnPwbsMqd4vgiQQwxTEhMkMTPV39B+Dgs9x2M6pPt9Z4GDPAy9/Cf/lIOyFBw==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.39/0rqestra_0.1.39_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "J4ggLm8CNGak01g3B1RAL1uOZ8GvQuWhPUeReeD9k/GUDrr/46zsjzrcX2feJFXx22fDJnsENyR2kpG6Cys5DA==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.38/0rqestra_0.1.38_universal.zip"
+      "signature": "LoVLLVmnjFJqH0YDXHYpUiDsvJnPwbsMqd4vgiQQwxTEhMkMTPV39B+Dgs9x2M6pPt9Z4GDPAy9/Cf/lIOyFBw==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.39/0rqestra_0.1.39_universal.zip"
     }
   }
 }
