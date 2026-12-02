@@ -1,19 +1,19 @@
 {
-  "version": "0.1.37",
-  "notes": "- Profilbilder delas med vänner, arbete med Managern syns i loggboken, vitare ljust läge\n- Loggbok per person i trädet, Update-knapp och repo-lösa projekt skickar loggbok\n- Team skapas automatiskt, Get started borta, och repo ger arbetsmapp\n- Enklare Friends: en vänlista, vänvy med inbjudan och delade projekt\n- Rök-testet känner igen folders-API:t",
-  "pub_date": "2026-12-01T20:04:38Z",
+  "version": "0.1.38",
+  "notes": "- Live Sync phases 1 and 2: Live Event Server, teammates' agents, activity and checklist sync\n- Project invitations open the same shared project, tree and repository",
+  "pub_date": "2026-12-02T20:55:17Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "yjxpoAn4orozxEZmz2FK0DuF/Y6CEF6PbpELMpUXzTM8jGopoGVO7Hdp1YMA9E9ftqfNiTJk+L6vCU8LTSHJAQ==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.37/0rqestra_0.1.37_x64-setup.exe"
+      "signature": "WLB/2Ik0ytR8MjxSi3MGAcIdJ7luWxNmTbIlFmt0AJASb8WC0nwFV6UPMGIYHqP0fUvYl8+Y51a7IJWBheu+Cg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.38/0rqestra_0.1.38_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "h0RtyFKm68GhtJ5bXDfdZ5vO9ENpBJWRjs5ij3HUn9Wb3Glhk+Ogrqr57Ys6WRu4EIDPJ/kgip/TDH/HCqsgDw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.37/0rqestra_0.1.37_universal.zip"
+      "signature": "J4ggLm8CNGak01g3B1RAL1uOZ8GvQuWhPUeReeD9k/GUDrr/46zsjzrcX2feJFXx22fDJnsENyR2kpG6Cys5DA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.38/0rqestra_0.1.38_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "h0RtyFKm68GhtJ5bXDfdZ5vO9ENpBJWRjs5ij3HUn9Wb3Glhk+Ogrqr57Ys6WRu4EIDPJ/kgip/TDH/HCqsgDw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.37/0rqestra_0.1.37_universal.zip"
+      "signature": "J4ggLm8CNGak01g3B1RAL1uOZ8GvQuWhPUeReeD9k/GUDrr/46zsjzrcX2feJFXx22fDJnsENyR2kpG6Cys5DA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.38/0rqestra_0.1.38_universal.zip"
     }
   }
 }
