@@ -1,19 +1,19 @@
 {
-  "version": "0.1.41",
-  "notes": "- Grå markering för projektet man är i, och delningsikonen vrids inte längre\n- Rätta självtestet och ett ostadigt synktest",
-  "pub_date": "2026-12-03T10:31:07Z",
+  "version": "0.1.42",
+  "notes": "- Synktesterna väntar på anslutningen överallt där ett meddelande ska fram\n- Stadigare synktest: vänta på anslutningen innan ett meddelande skickas\n- Tydlig start för nya användare och rätt symbol i meddelanden\n- Kortkommandon som i Claude och renare rubriker\n- Ny logga, modernare namn och lila färg i hela appen",
+  "pub_date": "2026-12-03T12:23:46Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "g0qaMu/7EktMBCwsXvWQeyGXam3WGoXbABuvew7Q07vIwz0f7mROnhbvd7Npdvuuq7HKYm21mskGXRSYIBoiCQ==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.41/0rqestra_0.1.41_x64-setup.exe"
+      "signature": "b8MZg8/mb8ILxNF/DyCefhoSliKkvZ/orbi68MCDigBpiq2gofSmdPABio+QG/4dvJ+FNXofboPYH67fXO4RBg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.42/0rqestra_0.1.42_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "XtVSUQuPYYzUyPawBtCkRa4+hQSdQ4kOoaXdG5VL4Qmns4kKFIQ89Vdlii0ZDSyUSBrXq3Q9ExRHg7IVAI3LDw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.41/0rqestra_0.1.41_universal.zip"
+      "signature": "u5MN/auRrv0HykmU0sHCNz6SCboamyY1uRpHv7rAjed2hMoZElSCRT7VXLJcqYelmD2W26E3xNiVZxOYPGpxDQ==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.42/0rqestra_0.1.42_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "XtVSUQuPYYzUyPawBtCkRa4+hQSdQ4kOoaXdG5VL4Qmns4kKFIQ89Vdlii0ZDSyUSBrXq3Q9ExRHg7IVAI3LDw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.41/0rqestra_0.1.41_universal.zip"
+      "signature": "u5MN/auRrv0HykmU0sHCNz6SCboamyY1uRpHv7rAjed2hMoZElSCRT7VXLJcqYelmD2W26E3xNiVZxOYPGpxDQ==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.42/0rqestra_0.1.42_universal.zip"
     }
   }
 }
