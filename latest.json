@@ -1,19 +1,19 @@
 {
-  "version": "0.1.39",
-  "notes": "- Inloggning i appen utan PowerShell, Copilot och Kimi fungerar, blå ikon för delade projekt\n- Friends: ingen vän öppnas automatiskt; klick på en vän visar era delade projekt, klick igen stänger",
-  "pub_date": "2026-12-02T21:46:06Z",
+  "version": "0.1.40",
+  "notes": "- Rena rapporter, Öppna i Word/PDF/Google Docs och hela teamet skriver\n- Samma raka typsnitt som Claude Code i chatten och rubrikerna\n- Chatten som i Claude, nya sidan AI accounts och lagad inloggning för Kimi\n- Live Event Server-test: mer marginal innan sessionen går ut, så att långsamma CI-maskiner hinner ansluta\n- Test för Live Sync: fast klocka så att testet inte beror på dagens datum\n- Projekt öppnas direkt i delad vy med chatt och träd, Claudes typsnitt\n- Enklare app, team efter uppgift och procent i trädet",
+  "pub_date": "2026-12-03T10:11:35Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "arKzOkCHjjbfO0NVVDq9WohHkPg/GRszdYRAMzoSM2mxnHpGYSak6eNg7lcomiAY1GNEC6di4vNIu4f629RqBg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.39/0rqestra_0.1.39_x64-setup.exe"
+      "signature": "Vmv9TllUjc3yQ694nIpMSfBQ/Xt2ZY49cM+B7Lu1Nh+k5gP13hHDG4+mm4+iPI716RP6PsYgPc386UGOUpB5Dg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.40/0rqestra_0.1.40_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "LoVLLVmnjFJqH0YDXHYpUiDsvJnPwbsMqd4vgiQQwxTEhMkMTPV39B+Dgs9x2M6pPt9Z4GDPAy9/Cf/lIOyFBw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.39/0rqestra_0.1.39_universal.zip"
+      "signature": "96M/XGd9LL8JBPCHKL6/qP46N18uRga9z3vHOTCPAlq1Qxv98il9+VYlRIW9n9UbyabZXkWdjqxMOl+n9CO5Ag==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.40/0rqestra_0.1.40_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "LoVLLVmnjFJqH0YDXHYpUiDsvJnPwbsMqd4vgiQQwxTEhMkMTPV39B+Dgs9x2M6pPt9Z4GDPAy9/Cf/lIOyFBw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.39/0rqestra_0.1.39_universal.zip"
+      "signature": "96M/XGd9LL8JBPCHKL6/qP46N18uRga9z3vHOTCPAlq1Qxv98il9+VYlRIW9n9UbyabZXkWdjqxMOl+n9CO5Ag==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.40/0rqestra_0.1.40_universal.zip"
     }
   }
 }
