@@ -1,19 +1,19 @@
 {
-  "version": "0.1.42",
-  "notes": "- Synktesterna väntar på anslutningen överallt där ett meddelande ska fram\n- Stadigare synktest: vänta på anslutningen innan ett meddelande skickas\n- Tydlig start för nya användare och rätt symbol i meddelanden\n- Kortkommandon som i Claude och renare rubriker\n- Ny logga, modernare namn och lila färg i hela appen",
-  "pub_date": "2026-12-03T12:23:46Z",
+  "version": "0.1.43",
+  "notes": "- Gemini, Copilot och Kimi blir extra agenter i teamet automatiskt\n- I läget Work directly går meddelanden som ber om teamet eller flera AI till teamet\n- Agentval enligt AC-21: den lediga agenten med högst prioritet tar uppgiften när den startar\n- Chefens namngivna agent tar inte alla parallella uppgifter, och projektnamnen får plats i menyn\n- Körningskortet visar vilken AI som gör varje uppgift och hur många som arbetar samtidigt\n- Flera AI arbetar samtidigt: uppgifterna delas mellan teamets agenter\n- Copilot och Kimi fungerar även när de är installerade med npm, och Kimi säger till när Git saknas\n- Projektet man pekar på i sidomenyn blir grått, som i Claude och Codex",
+  "pub_date": "2026-12-03T17:05:07Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "b8MZg8/mb8ILxNF/DyCefhoSliKkvZ/orbi68MCDigBpiq2gofSmdPABio+QG/4dvJ+FNXofboPYH67fXO4RBg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.42/0rqestra_0.1.42_x64-setup.exe"
+      "signature": "FBT87SZrl8Lu4UakqI1uAbomBg9QonMpDt/FoBhRwIKrcJpIGmnKjCN+S60udKOyONyZK6ALuGQzAxNhT6zoCg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.43/0rqestra_0.1.43_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "u5MN/auRrv0HykmU0sHCNz6SCboamyY1uRpHv7rAjed2hMoZElSCRT7VXLJcqYelmD2W26E3xNiVZxOYPGpxDQ==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.42/0rqestra_0.1.42_universal.zip"
+      "signature": "xhdVysZlnIjdmZy1gW6dW0vmyuShGByhIy5lbTdvnwJ6Ul9fipa7eApbed4Q6OsuU0fb33DG4H5iY8pJJdI+BQ==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.43/0rqestra_0.1.43_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "u5MN/auRrv0HykmU0sHCNz6SCboamyY1uRpHv7rAjed2hMoZElSCRT7VXLJcqYelmD2W26E3xNiVZxOYPGpxDQ==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.42/0rqestra_0.1.42_universal.zip"
+      "signature": "xhdVysZlnIjdmZy1gW6dW0vmyuShGByhIy5lbTdvnwJ6Ul9fipa7eApbed4Q6OsuU0fb33DG4H5iY8pJJdI+BQ==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.43/0rqestra_0.1.43_universal.zip"
     }
   }
 }
