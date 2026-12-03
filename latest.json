@@ -1,19 +1,19 @@
 {
-  "version": "0.1.40",
-  "notes": "- Rena rapporter, Öppna i Word/PDF/Google Docs och hela teamet skriver\n- Samma raka typsnitt som Claude Code i chatten och rubrikerna\n- Chatten som i Claude, nya sidan AI accounts och lagad inloggning för Kimi\n- Live Event Server-test: mer marginal innan sessionen går ut, så att långsamma CI-maskiner hinner ansluta\n- Test för Live Sync: fast klocka så att testet inte beror på dagens datum\n- Projekt öppnas direkt i delad vy med chatt och träd, Claudes typsnitt\n- Enklare app, team efter uppgift och procent i trädet",
-  "pub_date": "2026-12-03T10:11:35Z",
+  "version": "0.1.41",
+  "notes": "- Grå markering för projektet man är i, och delningsikonen vrids inte längre\n- Rätta självtestet och ett ostadigt synktest",
+  "pub_date": "2026-12-03T10:31:07Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "Vmv9TllUjc3yQ694nIpMSfBQ/Xt2ZY49cM+B7Lu1Nh+k5gP13hHDG4+mm4+iPI716RP6PsYgPc386UGOUpB5Dg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.40/0rqestra_0.1.40_x64-setup.exe"
+      "signature": "g0qaMu/7EktMBCwsXvWQeyGXam3WGoXbABuvew7Q07vIwz0f7mROnhbvd7Npdvuuq7HKYm21mskGXRSYIBoiCQ==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.41/0rqestra_0.1.41_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "96M/XGd9LL8JBPCHKL6/qP46N18uRga9z3vHOTCPAlq1Qxv98il9+VYlRIW9n9UbyabZXkWdjqxMOl+n9CO5Ag==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.40/0rqestra_0.1.40_universal.zip"
+      "signature": "XtVSUQuPYYzUyPawBtCkRa4+hQSdQ4kOoaXdG5VL4Qmns4kKFIQ89Vdlii0ZDSyUSBrXq3Q9ExRHg7IVAI3LDw==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.41/0rqestra_0.1.41_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "96M/XGd9LL8JBPCHKL6/qP46N18uRga9z3vHOTCPAlq1Qxv98il9+VYlRIW9n9UbyabZXkWdjqxMOl+n9CO5Ag==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.40/0rqestra_0.1.40_universal.zip"
+      "signature": "XtVSUQuPYYzUyPawBtCkRa4+hQSdQ4kOoaXdG5VL4Qmns4kKFIQ89Vdlii0ZDSyUSBrXq3Q9ExRHg7IVAI3LDw==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.41/0rqestra_0.1.41_universal.zip"
     }
   }
 }
