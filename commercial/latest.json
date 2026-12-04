@@ -1,0 +1,19 @@
+{
+  "version": "0.1.48",
+  "notes": "- Kundappen får sin egen backend: orqestra-commercial\n- Kundappens backend kan stå i repot",
+  "pub_date": "2026-12-04T09:16:05Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "h77KhodPS7n+UyiREi3A2/3es1Soa1tGHRAXFf8Q46dShZvQ3LYiSJ2N8E3cemU3Se+g2C1jzu3RXdXNAYrrCA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/commercial-v0.1.48/0rqestra_0.1.48_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "s+XyjbunSuu9uQCC3j9gY1iGliE5C1dIOxS6Zr5WHrzNOmDsgVRUKsfigZ+OKT+UiHwoflWGjLbRZdFwelZlBg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/commercial-v0.1.48/0rqestra_0.1.48_universal.zip"
+    },
+    "darwin-x86_64": {
+      "signature": "s+XyjbunSuu9uQCC3j9gY1iGliE5C1dIOxS6Zr5WHrzNOmDsgVRUKsfigZ+OKT+UiHwoflWGjLbRZdFwelZlBg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/commercial-v0.1.48/0rqestra_0.1.48_universal.zip"
+    }
+  }
+}
