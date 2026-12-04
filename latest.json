@@ -1,19 +1,19 @@
 {
-  "version": "0.1.45",
-  "notes": "- Visa aktuella rapporter och respektera valt AI\n- Riktiga AI-logotyper och färgade armar per AI\n- Alla AI:er jobbar åt alla roller: AI:n väljs när arbetet börjar",
-  "pub_date": "2026-12-03T21:40:16Z",
+  "version": "0.1.47",
+  "notes": "- Steg-för-steg-guide för kundappen, och rättad sandlådetext\n- Stramare sandlåda på macOS, efter fynd i CI\n- Helhetstestet får egna acceptanstester som agenterna aldrig ser\n- Agenternas kommandon körs i en sandlåda\n- Körningens budget blir ett verkligt tak, även med parallella agenter\n- Bevara tydlig sökvägsregel för relativa länkar\n- Prioritera prenumererade verktyg i teamval\n- Rätta sökvägsvakt och teamval för Orqestra AI\n- Orqestra AI rangordnas efter abonnemangsverktygen, och mappvakten känner igen länkade mappar\n- Rätta sökvägsvakt och teamval för Orqestra AI",
+  "pub_date": "2026-12-04T08:49:21Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "hUz5TT7pB6XGh1rw0GTckzJXblMdQAC07Wjg4bCXdeVjWmYUwriuPaUgWmVQErKJDDNw9kD2oufwSduAByQpDw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.45/0rqestra_0.1.45_x64-setup.exe"
+      "signature": "l1618O0RIIFBXid/dj6yDd7/1ORPkbVBOMMxQaBvR9Tpxvf69mOKDKG+BRSlkz1Oxj1w7U7hpfCvZxTP5FORCg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.47/0rqestra_0.1.47_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "LZ2Bz1nGed9bjz2r+v4lUcsGzh94475zb7VWKQ5psaXeyLae5LNC2U+0LNYh1uzpMO8clxPstzFsOrPHzYRMBg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.45/0rqestra_0.1.45_universal.zip"
+      "signature": "X4A2PmZWPhsXVskgLipW0NHT0PPpGeOpunW9mhJQOQuAUtOJs4nao9Prg9JPCnIHKkJ4ALc6S4J5S10Fr8VlDA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.47/0rqestra_0.1.47_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "LZ2Bz1nGed9bjz2r+v4lUcsGzh94475zb7VWKQ5psaXeyLae5LNC2U+0LNYh1uzpMO8clxPstzFsOrPHzYRMBg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.45/0rqestra_0.1.45_universal.zip"
+      "signature": "X4A2PmZWPhsXVskgLipW0NHT0PPpGeOpunW9mhJQOQuAUtOJs4nao9Prg9JPCnIHKkJ4ALc6S4J5S10Fr8VlDA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.47/0rqestra_0.1.47_universal.zip"
     }
   }
 }
