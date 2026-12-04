@@ -1,19 +1,19 @@
 {
-  "version": "0.1.47",
-  "notes": "- Steg-för-steg-guide för kundappen, och rättad sandlådetext\n- Stramare sandlåda på macOS, efter fynd i CI\n- Helhetstestet får egna acceptanstester som agenterna aldrig ser\n- Agenternas kommandon körs i en sandlåda\n- Körningens budget blir ett verkligt tak, även med parallella agenter\n- Bevara tydlig sökvägsregel för relativa länkar\n- Prioritera prenumererade verktyg i teamval\n- Rätta sökvägsvakt och teamval för Orqestra AI\n- Orqestra AI rangordnas efter abonnemangsverktygen, och mappvakten känner igen länkade mappar\n- Rätta sökvägsvakt och teamval för Orqestra AI",
-  "pub_date": "2026-12-04T08:49:21Z",
+  "version": "0.1.49",
+  "notes": "- Lightweight Manager fas 1–4: strikt Manager-roll, rollbaserad delegering och kompakt kontext\n- Universal Workspace fas 4–6: automatisk synk, samordnade Managers, val av arbetsyta, historik och återställning\n- Ignorera Supabase CLI:s lokala filer\n- Läget för kundappen i guiden och release.md\n- Kundappen får sin egen backend: orqestra-commercial\n- Kundappens backend kan stå i repot",
+  "pub_date": "2026-12-04T14:20:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "l1618O0RIIFBXid/dj6yDd7/1ORPkbVBOMMxQaBvR9Tpxvf69mOKDKG+BRSlkz1Oxj1w7U7hpfCvZxTP5FORCg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.47/0rqestra_0.1.47_x64-setup.exe"
+      "signature": "/aaXjWAqfbpd1HncF5rMIg4DGdr7qPRPpfyB+3XxBftPSyPQ53y4eVplRIrvbwQ0BczWR3MbJLO53DzyWQ4kCA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.49/0rqestra_0.1.49_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "X4A2PmZWPhsXVskgLipW0NHT0PPpGeOpunW9mhJQOQuAUtOJs4nao9Prg9JPCnIHKkJ4ALc6S4J5S10Fr8VlDA==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.47/0rqestra_0.1.47_universal.zip"
+      "signature": "RFNiUhBPi4y86PONApxamzm1kjAOBdvnpPhFprxK2vBDI795GK/grVYQf+HQhlAk1GvU20GUgpIQ/7BVa+fcDg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.49/0rqestra_0.1.49_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "X4A2PmZWPhsXVskgLipW0NHT0PPpGeOpunW9mhJQOQuAUtOJs4nao9Prg9JPCnIHKkJ4ALc6S4J5S10Fr8VlDA==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.47/0rqestra_0.1.47_universal.zip"
+      "signature": "RFNiUhBPi4y86PONApxamzm1kjAOBdvnpPhFprxK2vBDI795GK/grVYQf+HQhlAk1GvU20GUgpIQ/7BVa+fcDg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.49/0rqestra_0.1.49_universal.zip"
     }
   }
 }
