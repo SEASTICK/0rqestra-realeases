@@ -1,19 +1,19 @@
 {
-  "version": "0.1.52",
+  "version": "0.1.53",
   "notes": "- Uppdateringar: kundappens kanal, Inställningar bakom dialogen, reglage för automatiska uppdateringar (#50)\n- Intelligent routing: granskning och förbättringar (#49)\n- Samordna AI-routing och visa provförbrukning\n- OpenAI Responses API i gatewayen (GPT-6) (#48)\n- Windows-kontrollen: Dev-mappens mönster matchade även kundappens mapp\n- Förenkla AI och Billing för kundappen\n- Dokumentation: modellerna i helhetstesterna och Windows-kontrollen",
-  "pub_date": "2026-12-05T09:19:46Z",
+  "pub_date": "2026-12-05T09:26:03Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "/fQu+4Zcu1r9O2pFjb8fDYjxz9UD59LtmMjH3PC322rNFzvocHDji+jaxE+cuR0As1ue5EjFby6X9MzPXSDaAA==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/commercial-v0.1.52/0rqestra_0.1.52_x64-setup.exe"
+      "signature": "v16apWrcHCwQpDnbvg6hdQVDptoyqWF+qYKzkqPekZCNqs8IopVRf8Ub/oTdrhKDXc/YjxYGJC+Fjg/XJJt/Cg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/commercial-v0.1.53/0rqestra_0.1.53_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "utD3akgwEv0JeAsjarSUhClS8+bkDILNLBtgJmusqu6C1sfKKXr9MDusq54RxjaFPJqbWPeY1a+q2q5/YuEMAA==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/commercial-v0.1.52/0rqestra_0.1.52_universal.zip"
+      "signature": "jIkv0pJ2JUoa496k+bfDQ8NfItkbkfZkvMLVWjuK1IdGRhGZEdWfy3BHGXuvDhHJxXx3n9gSG22Fva/pVPoWAA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/commercial-v0.1.53/0rqestra_0.1.53_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "utD3akgwEv0JeAsjarSUhClS8+bkDILNLBtgJmusqu6C1sfKKXr9MDusq54RxjaFPJqbWPeY1a+q2q5/YuEMAA==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/commercial-v0.1.52/0rqestra_0.1.52_universal.zip"
+      "signature": "jIkv0pJ2JUoa496k+bfDQ8NfItkbkfZkvMLVWjuK1IdGRhGZEdWfy3BHGXuvDhHJxXx3n9gSG22Fva/pVPoWAA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/commercial-v0.1.53/0rqestra_0.1.53_universal.zip"
     }
   }
 }
