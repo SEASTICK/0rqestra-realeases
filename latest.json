@@ -1,19 +1,19 @@
 {
-  "version": "0.1.50",
-  "notes": "- Windows: genvägarna heter Orqestra Dev och Orqestra\n- Windows-kontrollen: installationsmappen tas från avinstallationsposten\n- Windows-kontrollen: enklare strängar i PowerShell, lint för sonden\n- Granskaren kör en annan modell än den som skrev koden\n- Windows-kontroll: Dev och kundappen installeras och uppdateras sida vid sida\n- Live Sync-testet: token som säkert gäller nästan en sekund\n- Guiden: resultat från de riktiga AI-testerna\n- Gatewayen slår på Anthropics prompt-cache\n- Gatewayen kan skicka en fast resonemangsnivå till OpenAI\n- Gatewayen tar rätt betalt för OpenAI:s cache-skrivningar och lång indata",
-  "pub_date": "2026-12-05T04:38:25Z",
+  "version": "0.1.54",
+  "notes": "- Uppdateringstestet inifrån appen: sparad data, normal stängning, rätt intervall i texten (#51)\n- Uppdateringar: kundappens kanal, Inställningar bakom dialogen, reglage för automatiska uppdateringar (#50)\n- Intelligent routing: granskning och förbättringar (#49)\n- Samordna AI-routing och visa provförbrukning\n- OpenAI Responses API i gatewayen (GPT-6) (#48)\n- Windows-kontrollen: Dev-mappens mönster matchade även kundappens mapp\n- Förenkla AI och Billing för kundappen\n- Dokumentation: modellerna i helhetstesterna och Windows-kontrollen",
+  "pub_date": "2026-12-05T16:11:33Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "FkntkqMt+g1INajvq+4zfC8UcF/Lsl4NkeB9lD+ehInNmD9wfwHH6at+7vzX9Y+0CqQl1FIkmRVFJajYREOjCg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.50/0rqestra_0.1.50_x64-setup.exe"
+      "signature": "MqvawhbiqGP7EUJ1U4+QddejV41QFNj5foWyYd+Blu5/ZeEyreV58SboxfdTmGQriFbK3R6o1zbne2xm1mHJAw==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.54/0rqestra_0.1.54_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "e2FEeyoFUdti1X08mRyBmiX2xu4xSt6RVduNRSzgUnRwiMmc0erko1IPqJ7FK+6O6mu8blaYr/N46Gxk9pMcAg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.50/0rqestra_0.1.50_universal.zip"
+      "signature": "2tfVt0rraF3YUe0AR72jpPRViEbT7rMDV7ZvyFWCUSR9bmShRqiq9HRJEO0Im7eZuwgIZmEKhpTKAmOHvd/dAA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.54/0rqestra_0.1.54_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "e2FEeyoFUdti1X08mRyBmiX2xu4xSt6RVduNRSzgUnRwiMmc0erko1IPqJ7FK+6O6mu8blaYr/N46Gxk9pMcAg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.50/0rqestra_0.1.50_universal.zip"
+      "signature": "2tfVt0rraF3YUe0AR72jpPRViEbT7rMDV7ZvyFWCUSR9bmShRqiq9HRJEO0Im7eZuwgIZmEKhpTKAmOHvd/dAA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.54/0rqestra_0.1.54_universal.zip"
     }
   }
 }
