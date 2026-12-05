@@ -1,19 +1,19 @@
 {
-  "version": "0.1.54",
-  "notes": "- Uppdateringstestet inifrån appen: sparad data, normal stängning, rätt intervall i texten (#51)\n- Uppdateringar: kundappens kanal, Inställningar bakom dialogen, reglage för automatiska uppdateringar (#50)\n- Intelligent routing: granskning och förbättringar (#49)\n- Samordna AI-routing och visa provförbrukning\n- OpenAI Responses API i gatewayen (GPT-6) (#48)\n- Windows-kontrollen: Dev-mappens mönster matchade även kundappens mapp\n- Förenkla AI och Billing för kundappen\n- Dokumentation: modellerna i helhetstesterna och Windows-kontrollen",
-  "pub_date": "2026-12-05T09:48:47Z",
+  "version": "0.1.56",
+  "notes": "- Bättre bedömning av svårighet och detaljer under varje chattsvar (#54)\n- Releaser: båda apparna från samma commit med samma version som standard (#52)\n- Fas 8-rapporten: driftsättning steg 1–2\n- Live Sync på i byggda appar: liveUrl till Live Event Server i teams-config.json\n- Driftskript för dropleten alltid med LF (.gitattributes)\n- Lightweight Manager fas 8: samordning mellan flera Managers (multiplayer)\n- Lightweight Manager fas 5–7.1: deterministisk orkestrering, strukturerad kommunikation, specialistutförande och granskningsoptimering",
+  "pub_date": "2026-12-05T16:18:40Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "BCkDUJp5t3e4TWozlPApGdjqjyMgAj8nrd59oRjdJKfrtg5WdFFLEwjBSTmXTYSMpLJ85ydlOVLQ2eVKX6j8CA==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/commercial-v0.1.54/0rqestra_0.1.54_x64-setup.exe"
+      "signature": "ysV5nFfX410tQSsgi7R4YTvgMmDdzLzQUCoFAATOynuUsbGfJNTZnc0HfI7cRE3V4WuMog+y+jRlKxp4Jxn2Bw==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/commercial-v0.1.56/0rqestra_0.1.56_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "ioXDI/Uz7OoWwomtgPZpdI7JICz7yXhKigdKdJi1WKSJSIoJZCfDu1Uo6rC+S4ifIWu8/rvLqIbzxiU70rbLDQ==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/commercial-v0.1.54/0rqestra_0.1.54_universal.zip"
+      "signature": "idK9FmB5Cny8duE6w5Kp7wPBX2TyZxlBaU2APNQYm6KtiZIShmf6KlBOXYwxmvkqGw2h89dZnWU5g8INPlf3BQ==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/commercial-v0.1.56/0rqestra_0.1.56_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "ioXDI/Uz7OoWwomtgPZpdI7JICz7yXhKigdKdJi1WKSJSIoJZCfDu1Uo6rC+S4ifIWu8/rvLqIbzxiU70rbLDQ==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/commercial-v0.1.54/0rqestra_0.1.54_universal.zip"
+      "signature": "idK9FmB5Cny8duE6w5Kp7wPBX2TyZxlBaU2APNQYm6KtiZIShmf6KlBOXYwxmvkqGw2h89dZnWU5g8INPlf3BQ==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/commercial-v0.1.56/0rqestra_0.1.56_universal.zip"
     }
   }
 }
