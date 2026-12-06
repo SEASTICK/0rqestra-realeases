@@ -1,19 +1,19 @@
 {
-  "version": "0.1.56",
-  "notes": "- Bättre bedömning av svårighet och detaljer under varje chattsvar (#54)\n- Releaser: båda apparna från samma commit med samma version som standard (#52)\n- Fas 8-rapporten: driftsättning steg 1–2\n- Live Sync på i byggda appar: liveUrl till Live Event Server i teams-config.json\n- Driftskript för dropleten alltid med LF (.gitattributes)\n- Lightweight Manager fas 8: samordning mellan flera Managers (multiplayer)\n- Lightweight Manager fas 5–7.1: deterministisk orkestrering, strukturerad kommunikation, specialistutförande och granskningsoptimering",
-  "pub_date": "2026-12-05T16:18:08Z",
+  "version": "0.2.1",
+  "notes": "# 0rqestra 0.2.0 – Development preview\n\n## New functionality\n\n- Browse project resources in Universal Folder Management and discover relevant files, symbols and references through the Resource Index. Agent-specific views respect each role's access.\n- Use project-scoped skills, tools and MCP resources. Managers use a shared playbook and assessment templates, and teams can reuse verified project memory and structured handoffs.\n- Collaborate through Friends project invitations with separate Managers, agent teams and subscriptions. Manager Bridge and Live Sync share approved project metadata, decisions, tasks, dependencies and activity.\n- Coordinate task ownership and prevent conflicting file reservations. The existing Dev Supabase and Live Sync infrastructure supports versioned shared resources and invalidation.\n\n## Improvements\n\n- Reduced redundant file reads in benchmark fixtures and improved context selection.\n- Lightweight Manager orchestration keeps routine scheduling and synchronization deterministic and preserves independent review.\n- Project-level membership, per-agent permissions and shared agent-tree filtering strengthen access boundaries.\n\n## Known limitations\n\n- The real two-account test with Edwin and SEASTICK is next (Phase 7.3). Hosted client-to-client latency and additional model-call measurements are pending.\n- Comprehensive real-model benchmarking is pending. Phase 8 UI refinement is postponed.\n- This release is for development preview on the test channel. Commercial functionality is outside this preview.",
+  "pub_date": "2026-12-06T19:01:39Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "2yCXdRqDSrnkecAFvcW+UCtAKkYLUkrFUzo42MfZ+W6JbQWkdShn9vVKuBl4FXWo6BAUdtKDq8Xpee7R/2i8BQ==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.56/0rqestra_0.1.56_x64-setup.exe"
+      "signature": "oB0h7GwxPeH7Gt8z2kFiXk5O01ZoM6mwQMUQrEK6pjp2YJDDbaf9f9v7ytAnmygWuprSd+CAUHjGbKMdVXfaCQ==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.2.1/0rqestra_0.2.1_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "4N0xPtmkVT6w0l4NCR5yHHHgpFVN+hk5irSgd5YRLlODSbfiYoNtHMvvpHYHcf4CX4pLOMJnrTnFzExKf3fvDg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.56/0rqestra_0.1.56_universal.zip"
+      "signature": "Co/wvr77Yg6nNJUZwsWqRcZPe5wNHb3qI93zYFGBO79XiFwwlFL/fN0VdN55pslZXmrv2/w86r9UWdaurTivCw==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.2.1/0rqestra_0.2.1_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "4N0xPtmkVT6w0l4NCR5yHHHgpFVN+hk5irSgd5YRLlODSbfiYoNtHMvvpHYHcf4CX4pLOMJnrTnFzExKf3fvDg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.1.56/0rqestra_0.1.56_universal.zip"
+      "signature": "Co/wvr77Yg6nNJUZwsWqRcZPe5wNHb3qI93zYFGBO79XiFwwlFL/fN0VdN55pslZXmrv2/w86r9UWdaurTivCw==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.2.1/0rqestra_0.2.1_universal.zip"
     }
   }
 }
