@@ -1,19 +1,19 @@
 {
-  "version": "0.2.4",
+  "version": "0.2.5",
   "notes": "# 0rqestra 0.2.0 – Development preview\n\n## New functionality\n\n- Browse project resources in Universal Folder Management and discover relevant files, symbols and references through the Resource Index. Agent-specific views respect each role's access.\n- Use project-scoped skills, tools and MCP resources. Managers use a shared playbook and assessment templates, and teams can reuse verified project memory and structured handoffs.\n- Collaborate through Friends project invitations with separate Managers, agent teams and subscriptions. Manager Bridge and Live Sync share approved project metadata, decisions, tasks, dependencies and activity.\n- Coordinate task ownership and prevent conflicting file reservations. The existing Dev Supabase and Live Sync infrastructure supports versioned shared resources and invalidation.\n\n## Improvements\n\n- Reduced redundant file reads in benchmark fixtures and improved context selection.\n- Lightweight Manager orchestration keeps routine scheduling and synchronization deterministic and preserves independent review.\n- Project-level membership, per-agent permissions and shared agent-tree filtering strengthen access boundaries.\n\n## Known limitations\n\n- The real two-account test with Edwin and SEASTICK is next (Phase 7.3). Hosted client-to-client latency and additional model-call measurements are pending.\n- Comprehensive real-model benchmarking is pending. Phase 8 UI refinement is postponed.\n- This release is for development preview on the test channel. Commercial functionality is outside this preview.",
-  "pub_date": "2026-12-07T17:10:16Z",
+  "pub_date": "2026-12-08T10:09:07Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "0WB1oeYwaRdDshbGnckok24Gfud+hXDg+0pcosXJGly/TC6j7CKkfb1LuFjrwL+Fps9gBZw7g8khTe5cu5xYCw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.2.4/0rqestra_0.2.4_x64-setup.exe"
+      "signature": "2e7oIiGDC3URYJB0slv+HHwcAoccw6Nj5C3GYyalycv6nrPFiGUT9tLWGpezB9Vmrs0F88rUS8EchsKHjhlqDg==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.2.5/0rqestra_0.2.5_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "I+DxyLoc9o9nUTqhHhCKakmtxoS5xsGNJEzwzW4s8HT7JhSmxHP/RRnssUg9w7jaI3LQMLBSpWB9sJxSwf7ZBg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.2.4/0rqestra_0.2.4_universal.zip"
+      "signature": "G9DM+wFt+vwzGAJD0l1emU8kViQoiKo7c4/3+DATLTPoB/PpQ/c1qjO8dNH7O+3B5nrbK4G2U9+Wee2fnRxJCA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.2.5/0rqestra_0.2.5_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "I+DxyLoc9o9nUTqhHhCKakmtxoS5xsGNJEzwzW4s8HT7JhSmxHP/RRnssUg9w7jaI3LQMLBSpWB9sJxSwf7ZBg==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.2.4/0rqestra_0.2.4_universal.zip"
+      "signature": "G9DM+wFt+vwzGAJD0l1emU8kViQoiKo7c4/3+DATLTPoB/PpQ/c1qjO8dNH7O+3B5nrbK4G2U9+Wee2fnRxJCA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.2.5/0rqestra_0.2.5_universal.zip"
     }
   }
 }
