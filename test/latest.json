@@ -1,19 +1,19 @@
 {
-  "version": "0.2.0",
-  "notes": "# 0rqestra 0.2.0 – Development preview\n\n## New functionality\n\n- Browse project resources in Universal Folder Management and discover relevant files, symbols and references through the Resource Index. Agent-specific views respect each role's access.\n- Use project-scoped skills, tools and MCP resources. Managers use a shared playbook and assessment templates, and teams can reuse verified project memory and structured handoffs.\n- Collaborate through Friends project invitations with separate Managers, agent teams and subscriptions. Manager Bridge and Live Sync share approved project metadata, decisions, tasks, dependencies and activity.\n- Coordinate task ownership and prevent conflicting file reservations. The existing Dev Supabase and Live Sync infrastructure supports versioned shared resources and invalidation.\n\n## Improvements\n\n- Reduced redundant file reads in benchmark fixtures and improved context selection.\n- Lightweight Manager orchestration keeps routine scheduling and synchronization deterministic and preserves independent review.\n- Project-level membership, per-agent permissions and shared agent-tree filtering strengthen access boundaries.\n\n## Known limitations\n\n- The real two-account test with Edwin and SEASTICK is next (Phase 7.3). Hosted client-to-client latency and additional model-call measurements are pending.\n- Comprehensive real-model benchmarking is pending. Phase 8 UI refinement is postponed.\n- This release is for development preview on the test channel. Commercial functionality is outside this preview.",
-  "pub_date": "2026-12-06T18:52:38Z",
+  "version": "0.2.7",
+  "notes": "# What's new in Orqestra\n\n## New\n\n- **One instruction, autonomous work.** Plans start on their own. Agents work in parallel and review each other; a\n  part that fails review is fixed and reviewed again. If it still fails, Orqestra re-plans just that part, at most\n  twice, within the same budget. A run is never reported as done when a part did not pass.\n- **Pause and Stop.** Pause starts nothing new until you resume. Stop ends the work.\n- **GitHub, safely.** Orqestra can create a private repository after you click, works on its own branch, and opens a\n  pull request only at the level you allowed. Agents never get your keys, push to main, force-push, merge or release.\n- **Visual answers in the chat.** Ask for a 3D surface or a graph with sliders and it is drawn in the chat, without\n  file, command or browser access.\n\n## Improved\n\n- **Allow / Deny is enforced by the app itself.** Commands or Chrome need your Allow for that request. The app keeps\n  the answer, refuses anything not allowed, and stops the work if you take it back.\n- **A calmer header:** just the chat's name and Environment.\n- **AI models.** Kimi, Llama and Mistral have their own families and logos. Nemotron is no longer offered. The Cohere\n  trial runs only when an approved test account picks it; Auto never chooses it.\n\n## Good to know\n\n- Your chats, projects, settings and sign-ins stay. Orqestra Dev and Orqestra keep separate data, backends and\n  updates.\n- Allow answers last until the app restarts.",
+  "pub_date": "2026-12-08T21:14:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "vIbIi2/yzO1AqxP4+MebRbhr69aRQ2o/opZG7z6XKAlLErGXGdgDtz+kNSSZY7+yDWxF5XH3aAZhDT9748ppCA==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/test-v0.2.0/0rqestra_0.2.0_x64-setup.exe"
+      "signature": "PDtzQjtdkmODFKZ1YRyV0ZWXy+RHc72jgP28P+lRrMytfU9uOqg2vce/rfTArpsctqJ5SlxzNwOyXcFQYvc7CA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/test-v0.2.7/0rqestra_0.2.7_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "cDtDEHsoePrrDbOpXnCV3ALg7vMRpYvef42Yi5mIVWMghh58VIfvbQS8sg4rVVR/L1kB0kBIlj3HE0uHYCAKCw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/test-v0.2.0/0rqestra_0.2.0_universal.zip"
+      "signature": "qWSyyogBzsvqPKuT0fXVj4xqBibodKp9b4bYr4O+F138Tc54JdUKB7qUqGb6/hCCrT8HAwFnHfzWvEB7CFBHBA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/test-v0.2.7/0rqestra_0.2.7_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "cDtDEHsoePrrDbOpXnCV3ALg7vMRpYvef42Yi5mIVWMghh58VIfvbQS8sg4rVVR/L1kB0kBIlj3HE0uHYCAKCw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/test-v0.2.0/0rqestra_0.2.0_universal.zip"
+      "signature": "qWSyyogBzsvqPKuT0fXVj4xqBibodKp9b4bYr4O+F138Tc54JdUKB7qUqGb6/hCCrT8HAwFnHfzWvEB7CFBHBA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/test-v0.2.7/0rqestra_0.2.7_universal.zip"
     }
   }
 }
