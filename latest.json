@@ -1,19 +1,19 @@
 {
-  "version": "0.2.10",
+  "version": "0.2.11",
   "notes": "# What's new in Orqestra\n\n## New\n\n- **One instruction, autonomous work.** Plans start on their own. Agents work in parallel and review each other; a\n  part that fails review is fixed and reviewed again. If it still fails, Orqestra re-plans just that part, at most\n  twice, within the same budget. A run is never reported as done when a part did not pass.\n- **Pause and Stop.** Pause starts nothing new until you resume. Stop ends the work.\n- **GitHub, safely.** Orqestra can create a private repository after you click, works on its own branch, and opens a\n  pull request only at the level you allowed. Agents never get your keys, push to main, force-push, merge or release.\n- **Visual answers in the chat.** Ask for a 3D surface or a graph with sliders and it is drawn in the chat, without\n  file, command or browser access.\n\n## Improved\n\n- **Allow / Deny is enforced by the app itself.** Commands or Chrome need your Allow for that request. The app keeps\n  the answer, refuses anything not allowed, and stops the work if you take it back.\n- **A calmer header:** just the chat's name and Environment.\n- **AI models.** Kimi, Llama and Mistral have their own families and logos. Nemotron is no longer offered. The Cohere\n  trial runs only when an approved test account picks it; Auto never chooses it.\n\n## Good to know\n\n- Your chats, projects, settings and sign-ins stay. Orqestra Dev and Orqestra keep separate data, backends and\n  updates.\n- Allow answers last until the app restarts.",
-  "pub_date": "2026-12-10T22:27:45Z",
+  "pub_date": "2026-12-11T10:07:09Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "m/fIxkBvnjcgjG18f8GlDz90t3M7sr3eCLdB0RnTRFTPryfa72+iqgw7BIbMmy0PBALU/JUhfVws6JUTOKhMAQ==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.2.10/0rqestra_0.2.10_x64-setup.exe"
+      "signature": "rzaVq5ETZiO45+CqIaVClwyBJCx67eTMtTcALLQl9JIiQdTZTIX//bX7Q6jIJfoeDl8lph7OAX1dXnqhRNC4DA==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.2.11/0rqestra_0.2.11_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "xBEVg9Tcz+1MIj8uJUjj9qmMbhDquD0W+GRsv2T8tZ02MJ/0SszCM/NUoCDXjzCG3WKkDK1R807pPUj/hegTBw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.2.10/0rqestra_0.2.10_universal.zip"
+      "signature": "168xIjvkvgfy/PB/6m3ogTExmLMo1RMbQ3XHf/4+n6pW4jHHb++Q0boUJE+Z5uA6iklMAbBgvftXbN/+qrzYBQ==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.2.11/0rqestra_0.2.11_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "xBEVg9Tcz+1MIj8uJUjj9qmMbhDquD0W+GRsv2T8tZ02MJ/0SszCM/NUoCDXjzCG3WKkDK1R807pPUj/hegTBw==",
-      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.2.10/0rqestra_0.2.10_universal.zip"
+      "signature": "168xIjvkvgfy/PB/6m3ogTExmLMo1RMbQ3XHf/4+n6pW4jHHb++Q0boUJE+Z5uA6iklMAbBgvftXbN/+qrzYBQ==",
+      "url": "https://github.com/SEASTICK/0rqestra/releases/download/v0.2.11/0rqestra_0.2.11_universal.zip"
     }
   }
 }
