@@ -1,19 +1,19 @@
 {
-  "version": "0.2.29",
-  "notes": "# What's new in Orqestra\n\n## New\n\n- **One instruction, autonomous work.** Plans start on their own. Agents work in parallel and review each other; a\n  part that fails review is fixed and reviewed again. If it still fails, Orqestra re-plans just that part, at most\n  twice, within the same budget. A run is never reported as done when a part did not pass.\n- **Pause and Stop.** Pause starts nothing new until you resume. Stop ends the work.\n- **GitHub, safely.** Orqestra can create a private repository after you click, works on its own branch, and opens a\n  pull request only at the level you allowed. Agents never get your keys, push to main, force-push, merge or release.\n- **Visual answers in the chat.** Ask for a 3D surface or a graph with sliders and it is drawn in the chat, without\n  file, command or browser access.\n\n## Improved\n\n- **Allow / Deny is enforced by the app itself.** Commands or Chrome need your Allow for that request. The app keeps\n  the answer, refuses anything not allowed, and stops the work if you take it back.\n- **A calmer header:** just the chat's name and Environment.\n- **AI models.** Kimi, Llama and Mistral have their own families and logos. Nemotron is no longer offered. The Cohere\n  trial runs only when an approved test account picks it; Auto never chooses it.\n\n## Good to know\n\n- Your chats, projects, settings and sign-ins stay. Orqestra Dev and Orqestra keep separate data, backends and\n  updates.\n- Allow answers last until the app restarts.",
-  "pub_date": "2026-12-25T19:32:06Z",
+  "version": "0.2.30",
+  "notes": "# What's new in Orqestra Dev\n\nHosting and multiplayer work against Orqestra Dev's server.\n\n## New\n\n- **Project type and platforms.** New project asks what you are building and shows what will be prepared.\n  Collaborators get the same choice.\n- **Cloud apps look after themselves.** An app starts the first time its owner opens it, rebuilds when its files\n  change, pauses after 15 minutes without use and wakes on the next visit. It shows its CPU, memory and disk use.\n- **Server apps inside Orqestra.** A shared project's server app gets its own box in the tree and runs in the preview.\n  **Add player** opens up to 8 separate windows to try multiplayer.\n- **Testers.** Invite a friend to use your app without seeing files, chats or logs, and remove them again.\n\n## Improved\n\n- Agents have full access to a cloud project's own Orqestra workspace. Changes are still yours to review and apply.\n- Team runs start from the latest shared files.\n- Orqestra says when a change stays on your computer because the Live view is on.\n- A shared project's files arrive as soon as you open it.\n- Agents you just added are no longer removed by an older refresh.\n- A static app serves only its public files.\n\n## Good to know\n\n- Dev's server runs one hosted app at a time.\n- There is no separate database per project yet.\n- Testers are new and not yet tried with a second account.\n- The installers are not signed by Apple or Microsoft. Windows: More info, then Run anyway. macOS: right-click,\n  then Open.",
+  "pub_date": "2026-12-26T18:07:18Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "M7oZh2UkC+20Rl8Qi3ZtwWlLAzbV14yWvsDhjRPHYhRBdl/p52DHn8L2fjIZvTTARC5qUKMF3+YbiTTfyVwbAA==",
-      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.29/0rqestra_0.2.29_x64-setup.exe"
+      "signature": "CU0b8WIdF1TKqWEfGN6+2A07ZBsXY85743aJrfyGh5RiE1APMNf8EtsF+Qbmz9FT06KZCmLa4/ff8ULrP71sDg==",
+      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.30/0rqestra_0.2.30_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "SzwaZZruECTDY1P7+Kak5kUt2AY5liOHCuNJMlNIIpi+Yh8YhDHLAKCaA7uQjyPPKwibdgTo8wWq7jVXDTwrDQ==",
-      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.29/0rqestra_0.2.29_universal.zip"
+      "signature": "pFVISc3YhAytxYci7qtTvnll8zYwg3V184aYbpYslXckXTyiDujrZhU9JBrV84NWHJDySiXTlH5/BdKlt/4CCw==",
+      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.30/0rqestra_0.2.30_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "SzwaZZruECTDY1P7+Kak5kUt2AY5liOHCuNJMlNIIpi+Yh8YhDHLAKCaA7uQjyPPKwibdgTo8wWq7jVXDTwrDQ==",
-      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.29/0rqestra_0.2.29_universal.zip"
+      "signature": "pFVISc3YhAytxYci7qtTvnll8zYwg3V184aYbpYslXckXTyiDujrZhU9JBrV84NWHJDySiXTlH5/BdKlt/4CCw==",
+      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.30/0rqestra_0.2.30_universal.zip"
     }
   }
 }
