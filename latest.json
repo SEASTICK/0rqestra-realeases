@@ -1,19 +1,19 @@
 {
-  "version": "0.2.30",
-  "notes": "# What's new in Orqestra Dev\n\nHosting and multiplayer work against Orqestra Dev's server.\n\n## New\n\n- **Project type and platforms.** New project asks what you are building and shows what will be prepared.\n  Collaborators get the same choice.\n- **Cloud apps look after themselves.** An app starts the first time its owner opens it, rebuilds when its files\n  change, pauses after 15 minutes without use and wakes on the next visit. It shows its CPU, memory and disk use.\n- **Server apps inside Orqestra.** A shared project's server app gets its own box in the tree and runs in the preview.\n  **Add player** opens up to 8 separate windows to try multiplayer.\n- **Testers.** Invite a friend to use your app without seeing files, chats or logs, and remove them again.\n\n## Improved\n\n- Agents have full access to a cloud project's own Orqestra workspace. Changes are still yours to review and apply.\n- Team runs start from the latest shared files.\n- Orqestra says when a change stays on your computer because the Live view is on.\n- A shared project's files arrive as soon as you open it.\n- Agents you just added are no longer removed by an older refresh.\n- A static app serves only its public files.\n\n## Good to know\n\n- Dev's server runs one hosted app at a time.\n- There is no separate database per project yet.\n- Testers are new and not yet tried with a second account.\n- The installers are not signed by Apple or Microsoft. Windows: More info, then Run anyway. macOS: right-click,\n  then Open.",
-  "pub_date": "2026-12-26T18:07:18Z",
+  "version": "0.2.31",
+  "notes": "# What's new in Orqestra Dev\n\n## Fixed\n\n- Opening **Computer access** no longer cuts off the app's team updates. Before, the app could keep saving an old\n  picture of your team, so agents disappeared or came back without an AI.\n\n## New\n\n- **Product cards you can recognise.** A document shows as a small page. An app that isn't running shows the latest\n  picture taken of it on this computer.\n- **See when Orqestra is waiting.** The tree animates while Orqestra waits for your answer, or a friend's.\n\n## Good to know\n\n- This update does not repair a team that already lost its AI. Send the Manager your request as a new message\n  instead of pressing Retry.\n- Dev's server runs one hosted app at a time.\n- The installers are not signed by Apple or Microsoft. Windows: More info, then Run anyway. macOS: right-click,\n  then Open.",
+  "pub_date": "2026-12-27T16:41:19Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "CU0b8WIdF1TKqWEfGN6+2A07ZBsXY85743aJrfyGh5RiE1APMNf8EtsF+Qbmz9FT06KZCmLa4/ff8ULrP71sDg==",
-      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.30/0rqestra_0.2.30_x64-setup.exe"
+      "signature": "flIy5GmugFrPL6ijj5IYVmKFiNpd8t61MnOVYNn0RWL4PNsSj5nkvOe50u1ryfr2UF1vqW1+SnVRjZxIXGaDCg==",
+      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.31/0rqestra_0.2.31_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "pFVISc3YhAytxYci7qtTvnll8zYwg3V184aYbpYslXckXTyiDujrZhU9JBrV84NWHJDySiXTlH5/BdKlt/4CCw==",
-      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.30/0rqestra_0.2.30_universal.zip"
+      "signature": "sr/kA2QhZIpgkJ5jkvP65uqivSmj//xjbdjXsEP54p9vs16RKSJcfwLLSrYIgp18H5DDHge9MVR/M3nebZmoAw==",
+      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.31/0rqestra_0.2.31_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "pFVISc3YhAytxYci7qtTvnll8zYwg3V184aYbpYslXckXTyiDujrZhU9JBrV84NWHJDySiXTlH5/BdKlt/4CCw==",
-      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.30/0rqestra_0.2.30_universal.zip"
+      "signature": "sr/kA2QhZIpgkJ5jkvP65uqivSmj//xjbdjXsEP54p9vs16RKSJcfwLLSrYIgp18H5DDHge9MVR/M3nebZmoAw==",
+      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.31/0rqestra_0.2.31_universal.zip"
     }
   }
 }
