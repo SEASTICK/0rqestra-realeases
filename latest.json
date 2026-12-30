@@ -1,19 +1,19 @@
 {
-  "version": "0.2.32",
-  "notes": "# What's new in Orqestra Dev\n\n## New\n\n- **Your whole team can use your folders**, also ones added before: every agent reads them and changes those that\n  allow it. Make a folder or an agent read only in Computer access. Secret files such as .env are left out.\n- **No more Apply.** Reviewed files are saved straight into your folder, never over a file you changed meanwhile.\n  What is unfinished stays out: the run card says why, and one button lets the team finish it. Undo takes a run back.\n- **Share your own folder** in a shared project, so changes go both ways. You see what is sent first, secret files\n  never are, and many removals wait for your yes.\n- **Several chats at once** in one project, in tabs.\n- **Read aloud** under a reply. **Remembered** opens what was saved.\n- **A published app is checked before it counts as ready.** Where it has a check file, two players try it.\n- **More in chat:** Ctrl+F, branch into a new chat, retry with another AI, instructions per chat.\n- **Get told** when a team is done or waits for you. Remove teams without projects in Settings, Account.\n\n## Fixed\n\n- The team reads your folder as it looks now, not an old copy.\n- Models you switch off are no longer used.\n- The team no longer stops on a reviewer whose AI can't take work.\n- Files from an agent that left the team are no longer stuck.\n- Adding and renaming files no longer loses or half-writes them.\n- Pictures and PDFs work with your own API keys and AI server.\n- Retry after a failed review redoes the job. Arabic and Hebrew read right to left.\n\n## Good to know\n\n- Publishing needs Dev's server, which runs one hosted app at a time.\n- The installers are unsigned. Windows: More info, Run anyway. macOS: System Settings, Privacy & Security, Open\n  Anyway.",
-  "pub_date": "2026-12-30T00:03:49Z",
+  "version": "0.2.33",
+  "notes": "# What's new in Orqestra Dev\n\n## Fixed\n\n- **More projects:** an account can now own 100 teams instead of 20, so new cloud and shared projects no longer stop\n  at the old limit.\n- **Retry** in the New project guide no longer makes a second project when cloud storage setup fails.\n\n## Good to know\n\n- Publishing needs Dev's server, which runs one hosted app at a time.\n- The installers are unsigned. Windows: More info, Run anyway. macOS: System Settings, Privacy & Security, Open\n  Anyway.",
+  "pub_date": "2026-12-30T19:51:04Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "j19gThTP7N6Uu15bMOWqlCerS4xY0VdJvp/s8tW+zFNmeyPrsxxNNf7/mxy4/OsPNH1HbbUqxYLZHT5KBr9TCg==",
-      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.32/0rqestra_0.2.32_x64-setup.exe"
+      "signature": "dgyre2/88AtyU47QRjQp7eI1Lp2tF+jccqSexzLQpXOBaeQdSiKbyqHzh6HL/MhaeY0aVNQ0aDOAPfriQgLtBA==",
+      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.33/0rqestra_0.2.33_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "q8pE8H7UX85P6TNe4n+Nx+a9OuDFmqiIX0ODN+/OxaxulggD1QqLRtcNI92yv1n2981l+Y6hK23qIaza+/Z8BA==",
-      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.32/0rqestra_0.2.32_universal.zip"
+      "signature": "jJKsbehKwwLjljDxNnqpopgN0c/nvbcmEJGj//RlTe0fjyiPGh6SwrOn0S8OSut9fW5EjoQtgPZUKZVIS3E0Cw==",
+      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.33/0rqestra_0.2.33_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "q8pE8H7UX85P6TNe4n+Nx+a9OuDFmqiIX0ODN+/OxaxulggD1QqLRtcNI92yv1n2981l+Y6hK23qIaza+/Z8BA==",
-      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.32/0rqestra_0.2.32_universal.zip"
+      "signature": "jJKsbehKwwLjljDxNnqpopgN0c/nvbcmEJGj//RlTe0fjyiPGh6SwrOn0S8OSut9fW5EjoQtgPZUKZVIS3E0Cw==",
+      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/v0.2.33/0rqestra_0.2.33_universal.zip"
     }
   }
 }
