@@ -1,19 +1,19 @@
 {
-  "version": "0.2.29",
-  "notes": "# What's new in Orqestra\n\n## New\n\n- **One instruction, autonomous work.** Plans start on their own. Agents work in parallel and review each other; a\n  part that fails review is fixed and reviewed again. If it still fails, Orqestra re-plans just that part, at most\n  twice, within the same budget. A run is never reported as done when a part did not pass.\n- **Pause and Stop.** Pause starts nothing new until you resume. Stop ends the work.\n- **GitHub, safely.** Orqestra can create a private repository after you click, works on its own branch, and opens a\n  pull request only at the level you allowed. Agents never get your keys, push to main, force-push, merge or release.\n- **Visual answers in the chat.** Ask for a 3D surface or a graph with sliders and it is drawn in the chat, without\n  file, command or browser access.\n\n## Improved\n\n- **Allow / Deny is enforced by the app itself.** Commands or Chrome need your Allow for that request. The app keeps\n  the answer, refuses anything not allowed, and stops the work if you take it back.\n- **A calmer header:** just the chat's name and Environment.\n- **AI models.** Kimi, Llama and Mistral have their own families and logos. Nemotron is no longer offered. The Cohere\n  trial runs only when an approved test account picks it; Auto never chooses it.\n\n## Good to know\n\n- Your chats, projects, settings and sign-ins stay. Orqestra Dev and Orqestra keep separate data, backends and\n  updates.\n- Allow answers last until the app restarts.",
-  "pub_date": "2026-12-25T19:32:54Z",
+  "version": "0.2.33",
+  "notes": "# What's new in Orqestra Dev\n\n## Fixed\n\n- **More projects:** an account can now own 100 teams instead of 20, so new cloud and shared projects no longer stop\n  at the old limit.\n- **Retry** in the New project guide no longer makes a second project when cloud storage setup fails.\n\n## Good to know\n\n- Publishing needs Dev's server, which runs one hosted app at a time.\n- The installers are unsigned. Windows: More info, Run anyway. macOS: System Settings, Privacy & Security, Open\n  Anyway.",
+  "pub_date": "2026-12-30T19:52:07Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "gQ86b90Z/WOf4ThChf+j2nL39dU8WWiADc0HmOyvADqTYc+Gvkoo9PxS+MiDGZ0WqKK5GZh85+u3etUcospUCA==",
-      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/commercial-v0.2.29/0rqestra_0.2.29_x64-setup.exe"
+      "signature": "+ABM5pa084Eaz3TnWToVbPAf+q40M5jesGflSCMbIMYk5NRodg9S7w+ZmlnAlWy4cId4Rzak4j0qoR30MrazCA==",
+      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/commercial-v0.2.33/0rqestra_0.2.33_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "fQhbn6KNy0ATeUsXyc7m+4ctBTewIbLT0QueSIIWZvCMi6A2RrHERxEGtDenH0wkZ6AbwqotojfEcOXa+XjGDA==",
-      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/commercial-v0.2.29/0rqestra_0.2.29_universal.zip"
+      "signature": "KWthfWYjiDon9LCpIeWVWWeWhW5/dcX2SMJ+uOMw4hD/xzz3+xqg1JPknoTA6dFXUq2kWH0Sz5d28laHkNMxCQ==",
+      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/commercial-v0.2.33/0rqestra_0.2.33_universal.zip"
     },
     "darwin-x86_64": {
-      "signature": "fQhbn6KNy0ATeUsXyc7m+4ctBTewIbLT0QueSIIWZvCMi6A2RrHERxEGtDenH0wkZ6AbwqotojfEcOXa+XjGDA==",
-      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/commercial-v0.2.29/0rqestra_0.2.29_universal.zip"
+      "signature": "KWthfWYjiDon9LCpIeWVWWeWhW5/dcX2SMJ+uOMw4hD/xzz3+xqg1JPknoTA6dFXUq2kWH0Sz5d28laHkNMxCQ==",
+      "url": "https://github.com/SEASTICK/0rqestra-realeases/releases/download/commercial-v0.2.33/0rqestra_0.2.33_universal.zip"
     }
   }
 }
